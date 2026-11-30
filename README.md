@@ -1,56 +1,110 @@
-Student Management
+# Student Management System
 
-A Java application for managing student records, built with Maven.
+A Java-based Student Management System built using Maven. This project provides functionality to manage student records through basic CRUD (Create, Read, Update, Delete) operations.
 
-Features
-Add, view, update, and delete student records
-[Add or remove features to match what your code does, e.g. search, courses, attendance]
-Tech Stack
-Language: Java
-Build tool: Maven (Maven Wrapper included)
-Framework: [e.g., Spring Boot — confirm from pom.xml]
-Database: [e.g., MySQL / H2 / PostgreSQL — confirm from pom.xml and config]
-Prerequisites
-JDK [version from pom.xml, e.g., 17 or later]
-[Database server, if required]
+## Features
 
-You do not need to install Maven separately. The included wrapper (mvnw / mvnw.cmd) downloads it automatically.
+- Add new student records
+- View student details
+- Update existing student records
+- Delete student records
 
-Getting Started
-1. Clone the repository
+## Tech Stack
+
+- **Language:** Java
+- **Build Tool:** Maven
+- **Framework:** Spring Boot (if configured in the project)
+- **Database:** MySQL / H2 / PostgreSQL (depending on configuration)
+
+## Prerequisites
+
+- JDK (version as specified in `pom.xml`)
+- Git
+- Database server (if required)
+
+**Note:** Maven does not need to be installed separately. The project includes Maven Wrapper (`mvnw` and `mvnw.cmd`).
+
+## Getting Started
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/siddharthkumar90/Student-management.git
 cd Student-management
+```
 
-2. Configure the database (if applicable)
-Create a database and update the connection settings in src/main/resources/application.properties:
+### 2. Configure the Database
 
-properties
-spring.datasource.url=jdbc:[db]://localhost:[port]/[db_name]
-spring.datasource.username=[username]
-spring.datasource.password=[password]
+If the application uses a database, update the following properties in `src/main/resources/application.properties`:
 
-3. Build the project
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/student_db
+spring.datasource.username=root
+spring.datasource.password=your_password
+```
+
+Replace the database name and credentials with your actual configuration.
+
+### 3. Build the Project
+
+**Windows:**
+
+```bash
 mvnw.cmd clean install
+```
 
-4. Run the application
+### 4. Run the Application
+
+**Windows:**
+
+```bash
 mvnw.cmd spring-boot:run
+```
 
-Then open http://localhost:8080 in your browser.
+Open your browser and visit:
 
-Project Structure
+[http://localhost:8080](http://localhost:8080)
+
+## Project Structure
+
+```text
 Student-management/
-├── .mvn/wrapper/      # Maven Wrapper files
-├── src/               # Application source code and resources
-├── mvnw               # Maven Wrapper (Linux/macOS)
-├── mvnw.cmd           # Maven Wrapper (Windows)
-├── pom.xml            # Project dependencies and build config
+│
+├── .mvn/
+│   └── wrapper/
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   └── resources/
+│   └── test/
+│
+├── mvnw
+├── mvnw.cmd
+├── pom.xml
 └── README.md
-Contributing
-Fork the repository
-Create a feature branch: git checkout -b feature/your-feature
-Commit your changes: git commit -m "Add your feature"
-Push and open a pull request
+```
 
-Author
+## CRUD Operations
 
-Siddharth Kumar — @siddharthkumar90
+| Operation | Description              |
+| --------- | ------------------------ |
+| Create    | Add a new student        |
+| Read      | View student records     |
+| Update    | Edit student information |
+| Delete    | Remove student records   |
+
+## Contributing
+
+Contributions are welcome!
+
+1. Fork this repository.
+2. Create a feature branch.
+3. Commit your changes.
+4. Push the branch.
+5. Submit a Pull Request.
+
+## Author
+
+**Siddharth Kumar**
+
+GitHub: @siddharthkumar90
