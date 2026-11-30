@@ -50,9 +50,6 @@ Fork the repository
 Create a feature branch: git checkout -b feature/your-feature
 Commit your changes: git commit -m "Add your feature"
 Push and open a pull request
-License
-
-[Add a license, e.g., MIT]
 
 Author
 
