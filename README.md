@@ -18,30 +18,21 @@ You do not need to install Maven separately. The included wrapper (mvnw / mvnw.c
 
 Getting Started
 1. Clone the repository
-bash
 git clone https://github.com/siddharthkumar90/Student-management.git
 cd Student-management
-2. Configure the database (if applicable)
 
+2. Configure the database (if applicable)
 Create a database and update the connection settings in src/main/resources/application.properties:
 
 properties
 spring.datasource.url=jdbc:[db]://localhost:[port]/[db_name]
 spring.datasource.username=[username]
 spring.datasource.password=[password]
+
 3. Build the project
-bash
-# Linux / macOS
-./mvnw clean install
-
-# Windows
 mvnw.cmd clean install
-4. Run the application
-bash
-# Linux / macOS
-./mvnw spring-boot:run
 
-# Windows
+4. Run the application
 mvnw.cmd spring-boot:run
 
 Then open http://localhost:8080 in your browser.
